@@ -1,0 +1,5 @@
+Cluster,Customers,Recency,Frequency,Monetary,Segment
+0,713,12.17,13.75,8088.02,High Value
+1,1622,181.51,1.32,341.0,Low Engagement
+2,837,17.7,2.19,557.32,Occasional
+3,1166,71.64,4.08,1801.78,Regular

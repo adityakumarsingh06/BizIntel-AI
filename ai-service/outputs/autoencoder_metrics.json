@@ -1,0 +1,10 @@
+{
+    "total_transactions": 392692,
+    "total_anomalies": 3665,
+    "anomaly_rate": 0.9333014168865167,
+    "test_anomaly_rate": 1.0050251256281406,
+    "threshold": 0.8889369964599609,
+    "threshold_percentile": 99,
+    "test_mean_reconstruction_error": 0.16689445078372955,
+    "epochs": 30
+}

@@ -1,0 +1,8 @@
+{
+    "mae": 19692.578125,
+    "rmse": 29288.854398900618,
+    "weekly_baseline_mae": 13829.859050520834,
+    "lookback": 30,
+    "forecast_days": 30,
+    "epochs": 50
+}
